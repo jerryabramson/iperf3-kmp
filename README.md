@@ -62,30 +62,34 @@ iperf3KMP is a cross-platform network performance testing app for Android, iOS, 
 ### `Platform Installers`
 
 > [!IMPORTANT]
-> ### Release 1.0.1: iOS and Android only
-> 1.0.1 is out for **iOS** (TestFlight public beta) and **Android** (Google Play testing).
-> The desktop installers further down are still **1.0.0**; desktop 1.0.1 hasn't been released yet.
+> ### Release 1.0.2: all platforms
+> 1.0.2 is out for **desktop** (macOS, Linux, Windows), **iOS** (TestFlight public beta) and
+> **Android** (Google Play testing). See [Release 1.0.2](https://github.com/jerryabramson/iperf3-kmp/releases/tag/1.0.2)
+> for what's new and the checksums (`SHA256SUMS.txt`).
 >
 > | Platform | Version | How to install |
 > |----------|---------|----------------|
-> | iOS / iPadOS | 1.0.1 | Open the [Apple TestFlight link](https://testflight.apple.com/join/dd3vdepe) on the device (installs the TestFlight app first if needed). |
-> | Android | 1.0.1 | 1. Join the [iperf3kmp-testers Google Group](https://groups.google.com/g/iperf3kmp-testers) with the Google account your phone uses.<br>2. Open the [Google Play test opt-in link](https://play.google.com/apps/internaltest/4701134935371941254) on the phone, signed in with that account, accept, and install from Play. It can take a few minutes after joining before the link works ("item not found" until then). |
+> | iOS / iPadOS | 1.0.2 | Open the [Apple TestFlight link](https://testflight.apple.com/join/dd3vdepe) on the device (installs the TestFlight app first if needed). |
+> | Android | 1.0.2 | 1. Join the [iperf3kmp-testers Google Group](https://groups.google.com/g/iperf3kmp-testers) with the Google account your phone uses.<br>2. Open the [Google Play test opt-in link](https://play.google.com/apps/internaltest/4701134935371941254) on the phone, signed in with that account, accept, and install from Play. It can take a few minutes after joining before the link works ("item not found" until then). The app doesn't appear in Play Store search while it's in testing. |
 
-# Release 0.1 Installers
+# Release 1.0.2 Installers
 
-| Installer                                                                                                                        | Operating System       | architecture |
-|----------------------------------------------------------------------------------------------------------------------------------|------------------------|--------------|
-| [iperf3KMP-1.0.0.dmg](https://github.com/jerryabramson/iperf3-kmp/releases/download/0.1/iperf3KMP-1.0.0.dmg)                     | macOS                  | `aarch64`    |
-| [iperf3kmp_1.0.0_arm64.deb](https://github.com/jerryabramson/iperf3-kmp/releases/download/0.1/iperf3kmp_1.0.0_arm64.deb)         | Debian/Ubuntu          | `arm64`      |
-| [iperf3kmp-1.0.0-1.aarch64.rpm](https://github.com/jerryabramson/iperf3-kmp/releases/download/0.1/iperf3kmp-1.0.0-1.aarch64.rpm) | Fedora/RHEL            | `aarch64`    |
-| `iperf3KMP-<version>.msi` (from 1.0.2) on [Releases](https://github.com/jerryabramson/iperf3-kmp/releases) — the `x86_64` `.msi`, run under emulation | Windows on ARM         | `arm64`      |
+| Installer | Operating System | architecture |
+|-----------|------------------|--------------|
+| [iperf3KMP-1.0.2.dmg](https://github.com/jerryabramson/iperf3-kmp/releases/download/1.0.2/iperf3KMP-1.0.2.dmg) | macOS | `aarch64` |
+| [iperf3kmp_1.0.2_arm64.deb](https://github.com/jerryabramson/iperf3-kmp/releases/download/1.0.2/iperf3kmp_1.0.2_arm64.deb) | Debian/Ubuntu | `arm64` |
+| [iperf3kmp-1.0.2-1.aarch64.rpm](https://github.com/jerryabramson/iperf3-kmp/releases/download/1.0.2/iperf3kmp-1.0.2-1.aarch64.rpm) | Fedora/RHEL | `aarch64` |
+| [iperf3KMP-1.0.2.msi](https://github.com/jerryabramson/iperf3-kmp/releases/download/1.0.2/iperf3KMP-1.0.2.msi) | Windows on ARM (recommended: runs under emulation, has Save/History) | `x86_64` |
+| [iperf3KMP-1.0.2-arm64.msi](https://github.com/jerryabramson/iperf3-kmp/releases/download/1.0.2/iperf3KMP-1.0.2-arm64.msi) | Windows on ARM (native, no Save/History) | `arm64` |
 
 
-| Installer                                                                                                                      | Operating System | architecture |
-|--------------------------------------------------------------------------------------------------------------------------------|------------------|--------------|
-| `iperf3KMP-<version>.msi` (from 1.0.2) on [Releases](https://github.com/jerryabramson/iperf3-kmp/releases)                     | Windows          | `x86_64`     |
-| [iperf3kmp_1.0.0_amd64.deb](https://github.com/jerryabramson/iperf3-kmp/releases/download/0.1/iperf3kmp_1.0.0_amd64.deb)       | Debian/Ubuntu    | `x86_64`     |
-| [iperf3kmp-1.0.0-1.x86_64.rpm](https://github.com/jerryabramson/iperf3-kmp/releases/download/0.1/iperf3kmp-1.0.0-1.x86_64.rpm) | Fedora/RHEL      | `x86_64`     |
+| Installer | Operating System | architecture |
+|-----------|------------------|--------------|
+| [iperf3KMP-1.0.2.msi](https://github.com/jerryabramson/iperf3-kmp/releases/download/1.0.2/iperf3KMP-1.0.2.msi) | Windows | `x86_64` |
+| [iperf3kmp_1.0.2_amd64.deb](https://github.com/jerryabramson/iperf3-kmp/releases/download/1.0.2/iperf3kmp_1.0.2_amd64.deb) | Debian/Ubuntu | `x86_64` |
+| [iperf3kmp-1.0.2-1.x86_64.rpm](https://github.com/jerryabramson/iperf3-kmp/releases/download/1.0.2/iperf3kmp-1.0.2-1.x86_64.rpm) | Fedora/RHEL | `x86_64` |
+
+Older desktop installers (1.0.0) remain under [Release 0.1](https://github.com/jerryabramson/iperf3-kmp/releases/tag/0.1).
 
 ### Installing the Windows `.msi`
 
@@ -102,7 +106,9 @@ It installs for the **current user only** (into `%LOCALAPPDATA%\iperf3KMP`, Star
     click **More info** → **Run anyway**. The browser may also ask you to **Keep** the download
     first (Edge: **…** → **Keep** → **Show more** → **Keep anyway**).
 * **Windows on Arm:** use the same `x86_64` `.msi`. It runs under Windows' x64 emulation, and
-  Save/History works there.
+  Save/History works there. The native `iperf3KMP-<version>-arm64.msi` also works but has no
+  Save/History. The two share one install, so uninstall one (Settings → Apps) before installing
+  the other. The PowerShell one-liner always installs the `x86_64` `.msi`.
 * **Upgrading from 1.0.0:** 1.0.0 installed for all users into Program Files; uninstall it first
   (Settings → Apps) so you don't end up with two copies.
 
